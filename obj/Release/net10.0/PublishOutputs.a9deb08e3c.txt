@@ -1,0 +1,4 @@
+C:\Users\anbiy\Desktop\testV\Testv1\bin\Release\net10.0\publish\wwwroot\index.html
+C:\Users\anbiy\Desktop\testV\Testv1\bin\Release\net10.0\publish\Testv1.runtimeconfig.json
+C:\Users\anbiy\Desktop\testV\Testv1\bin\Release\net10.0\publish\dotnet.js
+C:\Users\anbiy\Desktop\testV\Testv1\bin\Release\net10.0\publish\web.config
